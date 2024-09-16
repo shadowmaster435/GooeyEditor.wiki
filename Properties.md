@@ -3,8 +3,7 @@
 
 
 
-``
-    private boolean method = false;
+`private boolean method = false;
     
     public boolean field = false;
     
@@ -23,4 +22,4 @@
     
     public boolean getMethod() {
         return method;
-    }``
+    }`
