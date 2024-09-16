@@ -2,3 +2,5 @@ This guide will provide examples on how to implement this for your mod as well a
 
 
 [Element Creation](https://github.com/shadowmaster435/GooeyEditor/wiki/Element-Creation)
+
+[Implementation](https://github.com/shadowmaster435/GooeyEditor/wiki/Implementation)
