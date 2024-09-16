@@ -1,3 +1,4 @@
+a
 `
 private boolean method = false;
     
