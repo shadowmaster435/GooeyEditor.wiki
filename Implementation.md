@@ -1,1 +1,4 @@
-Guide to implementing this for your mod.
+### Screens
+Screens are straightforward if using code exported from the editor simply copy and paste the code into a new class file.
+
+To load a screen from json. You must use [this method](https://github.com/shadowmaster435/GooeyEditor/blob/9aec8c8ac26be5056dbef2f24a89dd2d48a567ef/src/main/java/org/shadowmaster435/gooeyeditor/screen/GuiScreen.java#L139), elements loaded this way must be manually obtained you can use [this method](https://github.com/shadowmaster435/GooeyEditor/blob/9aec8c8ac26be5056dbef2f24a89dd2d48a567ef/src/main/java/org/shadowmaster435/gooeyeditor/screen/GuiScreen.java#L59) to get elements by their name.
