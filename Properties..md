@@ -1,3 +1,4 @@
+
 private boolean method = false;
 
 public boolean field = false;
@@ -18,3 +19,4 @@ public void setMethod(boolean value) {
 public boolean getMethod() {
     return method;
 }
+
