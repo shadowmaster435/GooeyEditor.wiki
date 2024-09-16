@@ -45,7 +45,7 @@ public static MyFirstElement createElement() {
 
 ***
 
-### Properties.
+### Properties
 
 To add properties for an element to the editor you must create and register properties.
 
