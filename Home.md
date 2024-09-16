@@ -1,1 +1,4 @@
 This guide will provide examples on how to implement this for your mod as well as create your own elements.
+
+
+[Element Creation](https://github.com/shadowmaster435/GooeyEditor/wiki/Element-Creation)
