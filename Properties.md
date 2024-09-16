@@ -1,5 +1,5 @@
 a
-`
+
 private boolean method = false;
     
     public boolean field = false;
@@ -20,4 +20,3 @@ private boolean method = false;
     public boolean getMethod() {
         return method;
     }
-`
