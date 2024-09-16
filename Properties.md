@@ -20,3 +20,5 @@ Sample code
     public boolean getMethod() {
         return method;
     }
+
+test
