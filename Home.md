@@ -1,1 +1,1 @@
-This will provide examples on how to implement this for your mod as well as create your own elements.
+This guide will provide examples on how to implement this for your mod as well as create your own elements.
