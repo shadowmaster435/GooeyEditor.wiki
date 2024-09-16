@@ -1,0 +1,1 @@
+Guide to implementing this for your mod.
