@@ -2,6 +2,46 @@ Overview on how to create and register elements.
 
 
 
+### Basics
+
+To start you will want a barebones element class (see below)
+```
+import org.shadowmaster435.gooeyeditor.screen.elements.GuiElement;
+
+public class MyFirstElement extends GuiElement {
+
+    // An init method like this is required or else an error will be thrown
+    // Additional init methods are allowed however.
+    // All fields tied to properties must have a default value.
+    public MyFirstElement(int x, int y, boolean editMode) {
+        super(x, y, editMode);
+    }
+
+    @Override
+    public Property[] getProperties() {
+        return new Property[]{};
+    }
+}
+```
+By default elements have many built in functions for rendering ([see here.](https://github.com/shadowmaster435/GooeyEditor/blob/9aec8c8ac26be5056dbef2f24a89dd2d48a567ef/src/main/java/org/shadowmaster435/gooeyeditor/screen/elements/SealedGuiElement.java#L1023))
+As well as utility functions such as iterating through all child element, children of those child elements (and so on). ([see here](https://github.com/shadowmaster435/GooeyEditor/blob/9aec8c8ac26be5056dbef2f24a89dd2d48a567ef/src/main/java/org/shadowmaster435/gooeyeditor/screen/elements/GuiElement.java#L193))
+
+
+To register an element so it appears in the editor you can do the following. Its not required but is recommended that you do this at mod initialization.
+```
+public static void onInitialize() {
+    ...
+    GooeyEditor.registerElement(Identifier.of("somemod:someelement"), "Example Element", SomeClass::createElement);
+    ...
+}
+public static MyFirstElement createElement() {
+    return new MyFirstElement(0,0, true);
+}
+
+```
+
+
+
 
 ***
 
@@ -28,8 +68,6 @@ To register a field as a property it MUST be public or else an error will be thr
 If registering a private field or extra functionality is desired one may register a getter and setter method.
 
 
-`
-
 Example
 ```
 
@@ -39,8 +77,6 @@ public int field = 0;
 
 @Override
 public Property[] getProperties() {
-
-   
     var field_property = new Property("Field Example", "field", "field", Integer.class);
     
     var method_property = new Property("Method Example", "setMethod", "getMethod", Boolean.class);
