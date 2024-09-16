@@ -102,3 +102,11 @@ public Property[] getProperties() {
 
 ```
 
+***
+
+### Rendering
+
+Rendering is split into 2 stages ([see here](https://github.com/shadowmaster435/GooeyEditor/blob/9aec8c8ac26be5056dbef2f24a89dd2d48a567ef/src/main/java/org/shadowmaster435/gooeyeditor/screen/elements/SealedGuiElement.java#L1053)).
+You will most likely be doing most rendering in the [pre transform](https://github.com/shadowmaster435/GooeyEditor/blob/9aec8c8ac26be5056dbef2f24a89dd2d48a567ef/src/main/java/org/shadowmaster435/gooeyeditor/screen/elements/SealedGuiElement.java#L1084) method, as anything rendered here will have any element transforms applied.
+
+
