@@ -1,3 +1,4 @@
+To register properties 
 
 private boolean method = false;
 
@@ -19,4 +20,5 @@ public void setMethod(boolean value) {
 public boolean getMethod() {
     return method;
 }
+
 
