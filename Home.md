@@ -19,7 +19,7 @@ put this in your build.gradle repositories
 
 And this in your dependancies
 ```
-    modImplementation 'org.shadowmaster435:GooeyEditor-0.0.1'
+    modImplementation 'org.shadowmaster435:GooeyEditor-VERSION'
 ```
 
 [Element Creation](https://github.com/shadowmaster435/GooeyEditor/wiki/Element-Creation)
