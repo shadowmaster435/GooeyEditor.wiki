@@ -25,3 +25,10 @@ And this in your dependancies
 [Element Creation](https://github.com/shadowmaster435/GooeyEditor/wiki/Element-Creation)
 
 [Implementation](https://github.com/shadowmaster435/GooeyEditor/wiki/Implementation)
+
+# Editor Controls
+
+Undo: Crtl + Z
+Redo: Crtl + Shift + Z
+Prevent Resizing: Left Alt
+
