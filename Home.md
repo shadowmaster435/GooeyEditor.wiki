@@ -28,7 +28,7 @@ And this in your dependancies
 
 # Editor Controls
 
-Undo: Crtl + Z
-Redo: Crtl + Shift + Z
-Prevent Resizing: Left Alt
+* Undo: Crtl + Z
+* Redo: Crtl + Shift + Z
+* Prevent Resizing: Left Alt
 
