@@ -30,5 +30,5 @@ And this in your dependancies
 
 * Undo: Crtl + Z
 * Redo: Crtl + Shift + Z
-* Prevent Resizing: Left Alt
+* Prevent Resizing: (Hold) Left Alt
 
